@@ -5,5 +5,5 @@
 |------|-----|------|-------|-------|-----|
 |1.|Laxmi M Sayannavar|civil|Ashraya badavane Gokak|drawing||
 |2.|Harash V Ambewadkar|CH|shastri nagar|singing|![](https://user-images.githubusercontent.com/97503896/149148053-912de057-8220-4fe7-be2f-5feb5f4b703e.jpg)|
-|3.|Siddhant Majale|MECH|TILAKWADI, BGM|playing guitar||
+|3.|Siddhant Majale|MECH|TILAKWADI, BGM|playing guitar|![](https://github.com/GDIV-G05/Automatic-cup-crusher/blob/main/wiki_images/Screenshot%20(2).png?raw=true)|
 |4.|Harish Tippeswami|civil|
